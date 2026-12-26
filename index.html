@@ -1,1 +1,177 @@
-{"spdxVersion":"SPDX-2.3","dataLicense":"CC0-1.0","SPDXID":"SPDXRef-DOCUMENT","name":"com.github.Claudeai-G1/ecohub-_web","documentNamespace":"https://spdx.org/spdxdocs/protobom/1fc5e1a6-0115-478a-8363-522df5bcb5af","creationInfo":{"creators":["Tool: protobom-v0.0.0-20261218144205-d89a81ef7e77+dirty","Tool: GitHub.com-Dependency-Graph"],"created":"2026-12-26T14:20:38Z"},"packages":[{"name":"com.github.Claudeai-G1/ecohub-_web","SPDXID":"SPDXRef-github-Claudeai-G1-ecohub-web-main-f78188","versionInfo":"main","downloadLocation":"git+https://github.com/Claudeai-G1/ecohub-_web","filesAnalyzed":false,"licenseDeclared":"MIT","externalRefs":[{"referenceCategory":"PACKAGE-MANAGER","referenceType":"purl","referenceLocator":"pkg:github/Claudeai-G1/ecohub-_web@main"}]}],"relationships":[{"spdxElementId":"SPDXRef-DOCUMENT","relatedSpdxElement":"SPDXRef-github-Claudeai-G1-ecohub-web-main-f78188","relationshipType":"DESCRIBES"}]}
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="EcoHub brings environmental learning and community action together.">
+  <title>EcoHub — Learn. Connect. Make an impact.</title>
+  <style>
+    :root {
+      color-scheme: light;
+      --forest: #173d32;
+      --green: #2f7254;
+      --lime: #d7ed9c;
+      --cream: #f7f7ef;
+      --ink: #1d3028;
+      --muted: #64736a;
+      --white: #fff;
+      font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    }
+
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body { margin: 0; background: var(--cream); color: var(--ink); }
+    a { color: inherit; }
+    .wrap { width: min(1120px, calc(100% - 48px)); margin-inline: auto; }
+
+    header { padding: 22px 0; }
+    .nav { display: flex; align-items: center; justify-content: space-between; gap: 24px; }
+    .brand { display: inline-flex; align-items: center; gap: 10px; color: var(--forest); font-size: 1.25rem; font-weight: 800; text-decoration: none; letter-spacing: -.04em; }
+    .brand-mark { display: grid; width: 36px; height: 36px; place-items: center; border-radius: 12px; background: var(--green); color: var(--white); font-size: 1.1rem; }
+    .nav-links { display: flex; align-items: center; gap: 28px; color: var(--muted); font-size: .92rem; }
+    .nav-links a { text-decoration: none; }
+    .nav-links a:hover { color: var(--forest); }
+    .button { display: inline-flex; align-items: center; justify-content: center; min-height: 48px; padding: 0 20px; border: 0; border-radius: 999px; background: var(--forest); color: var(--white); font: inherit; font-weight: 700; text-decoration: none; transition: transform .18s ease, background .18s ease; }
+    .button:hover { transform: translateY(-2px); background: var(--green); }
+    .button-light { background: var(--white); color: var(--forest); }
+    .button-light:hover { background: var(--lime); }
+
+    .hero { display: grid; grid-template-columns: 1.05fr .95fr; align-items: center; gap: 64px; padding: 72px 0 88px; }
+    .eyebrow { display: inline-flex; align-items: center; gap: 8px; margin: 0 0 20px; color: var(--green); font-size: .78rem; font-weight: 800; letter-spacing: .13em; text-transform: uppercase; }
+    .eyebrow::before { width: 22px; height: 2px; background: currentColor; content: ""; }
+    h1 { max-width: 650px; margin: 0; color: var(--forest); font-size: clamp(3rem, 6.3vw, 5.5rem); line-height: .99; letter-spacing: -.075em; }
+    .hero-copy { max-width: 530px; margin: 24px 0 30px; color: var(--muted); font-size: 1.12rem; line-height: 1.75; }
+    .hero-actions { display: flex; flex-wrap: wrap; gap: 12px; }
+    .hero-art { position: relative; min-height: 390px; overflow: hidden; display: flex; align-items: end; padding: 34px; border-radius: 32px; background: radial-gradient(circle at 76% 18%, #d7ed9c 0 10%, transparent 10.5%), linear-gradient(145deg, #c8dfb0, #82b38b 56%, #39795c); }
+    .sun { position: absolute; top: 54px; right: 68px; width: 120px; aspect-ratio: 1; border-radius: 50%; background: #f7f1c8; opacity: .9; }
+    .hill { position: absolute; right: -50px; bottom: 102px; width: 115%; height: 190px; border-radius: 50% 50% 0 0; background: #4b8b65; transform: rotate(-8deg); }
+    .hill-back { right: 95px; bottom: 136px; width: 95%; height: 150px; background: #6ea778; transform: rotate(9deg); }
+    .plant { position: absolute; right: 25%; bottom: 135px; z-index: 1; width: 4px; height: 95px; border-radius: 4px; background: #285d43; transform: rotate(8deg); }
+    .plant::before, .plant::after { position: absolute; width: 34px; height: 17px; border-radius: 100% 0 100% 0; background: #285d43; content: ""; }
+    .plant::before { top: 25px; left: 2px; transform: rotate(-22deg); }
+    .plant::after { top: 48px; right: 1px; transform: scaleX(-1) rotate(-22deg); }
+    .hero-card { position: relative; z-index: 2; max-width: 330px; padding: 22px; border: 1px solid rgb(255 255 255 / 55%); border-radius: 20px; background: rgb(255 255 255 / 88%); backdrop-filter: blur(8px); }
+    .hero-card strong { display: block; margin-bottom: 8px; color: var(--forest); font-size: 1.12rem; }
+    .hero-card p { margin: 0; color: var(--muted); font-size: .92rem; line-height: 1.6; }
+
+    .section { padding: 78px 0; }
+    .section-heading { max-width: 620px; margin-bottom: 34px; }
+    .section-heading h2 { margin: 0 0 14px; color: var(--forest); font-size: clamp(2rem, 4vw, 3.2rem); line-height: 1.08; letter-spacing: -.055em; }
+    .section-heading p { margin: 0; color: var(--muted); font-size: 1rem; line-height: 1.7; }
+    .programs { background: var(--white); }
+    .cards { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; }
+    .card { min-height: 245px; padding: 26px; border: 1px solid #e8eee8; border-radius: 22px; background: #fcfdf9; }
+    .card-icon { display: grid; width: 46px; height: 46px; margin-bottom: 26px; place-items: center; border-radius: 15px; background: #e8f2d5; color: var(--forest); font-size: 1.2rem; font-weight: 800; }
+    .card h3 { margin: 0 0 10px; color: var(--forest); font-size: 1.18rem; }
+    .card p { margin: 0; color: var(--muted); line-height: 1.65; }
+
+    .mission { display: grid; grid-template-columns: .8fr 1.2fr; align-items: start; gap: 70px; }
+    .mission h2 { margin: 0; color: var(--forest); font-size: clamp(2rem, 4vw, 3.2rem); line-height: 1.08; letter-spacing: -.055em; }
+    .mission p { margin: 4px 0 0; color: var(--muted); font-size: 1.05rem; line-height: 1.8; }
+    .cta { margin: 18px 0 76px; padding: 42px; border-radius: 28px; background: var(--forest); color: var(--white); display: flex; align-items: center; justify-content: space-between; gap: 30px; }
+    .cta h2 { max-width: 580px; margin: 0; font-size: clamp(1.7rem, 3vw, 2.5rem); letter-spacing: -.045em; }
+    footer { padding: 24px 0 34px; border-top: 1px solid #e5e9e1; color: var(--muted); font-size: .88rem; }
+    .footer-inner { display: flex; justify-content: space-between; gap: 20px; }
+
+    @media (max-width: 760px) {
+      .wrap { width: min(100% - 32px, 560px); }
+      .nav-links { gap: 14px; }
+      .nav-links a:first-child { display: none; }
+      .nav-links .button { min-height: 42px; padding-inline: 14px; font-size: .85rem; }
+      .hero { grid-template-columns: 1fr; gap: 38px; padding: 50px 0 64px; }
+      .hero-art { min-height: 330px; }
+      .cards { grid-template-columns: 1fr; }
+      .card { min-height: auto; }
+      .mission { grid-template-columns: 1fr; gap: 20px; }
+      .cta { align-items: flex-start; flex-direction: column; padding: 30px; }
+      .footer-inner { flex-direction: column; gap: 6px; }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+      *, *::before, *::after { transition-duration: .01ms !important; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wrap nav">
+      <a class="brand" href="#home" aria-label="EcoHub home"><span class="brand-mark" aria-hidden="true">E</span> EcoHub</a>
+      <nav class="nav-links" aria-label="Main navigation">
+        <a href="#programs">Explore</a>
+        <a href="#mission">Our mission</a>
+        <a class="button" href="#programs">Discover EcoHub</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="home">
+    <section class="wrap hero" aria-labelledby="hero-title">
+      <div>
+        <p class="eyebrow">Learning for a living planet</p>
+        <h1>Small actions.<br>Lasting impact.</h1>
+        <p class="hero-copy">EcoHub brings environmental learning and community action together. Explore ideas, share knowledge, and help your community move toward a more sustainable future.</p>
+        <div class="hero-actions">
+          <a class="button" href="#programs">Explore the hub <span aria-hidden="true">&nbsp;→</span></a>
+          <a class="button button-light" href="#mission">Why EcoHub</a>
+        </div>
+      </div>
+      <div class="hero-art" role="img" aria-label="Illustration of green hills, a growing plant, and the sun">
+        <div class="sun"></div><div class="hill hill-back"></div><div class="hill"></div><div class="plant"></div>
+        <div class="hero-card">
+          <strong>Good things grow together.</strong>
+          <p>Connect learning with practical climate action in your community.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="programs section" id="programs" aria-labelledby="programs-title">
+      <div class="wrap">
+        <div class="section-heading">
+          <p class="eyebrow">Explore EcoHub</p>
+          <h2 id="programs-title">A place to learn, share, and take action.</h2>
+          <p>Bring environmental education and community activity into one welcoming space.</p>
+        </div>
+        <div class="cards">
+          <article class="card">
+            <div class="card-icon" aria-hidden="true">01</div>
+            <h3>Learn something new</h3>
+            <p>Build climate knowledge with courses and quizzes designed to make learning engaging.</p>
+          </article>
+          <article class="card">
+            <div class="card-icon" aria-hidden="true">02</div>
+            <h3>Stay connected</h3>
+            <p>Share announcements and discover events that bring environmental communities together.</p>
+          </article>
+          <article class="card">
+            <div class="card-icon" aria-hidden="true">03</div>
+            <h3>Make an impact</h3>
+            <p>Support online clubs, celebrate local action, and keep track of the difference you make.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="wrap section mission" id="mission" aria-labelledby="mission-title">
+      <div>
+        <p class="eyebrow">Our mission</p>
+        <h2 id="mission-title">Knowledge is a starting point.</h2>
+      </div>
+      <p>EcoHub supports environmental institutions and communities as they teach, mobilize, and work together. By connecting education with shared action, we can help more people take part in building a healthier, more sustainable future.</p>
+    </section>
+
+    <section class="wrap cta" aria-label="Get started">
+      <h2>Bring your community into the conversation.</h2>
+      <a class="button button-light" href="#programs">Explore the programs <span aria-hidden="true">&nbsp;→</span></a>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap footer-inner">
+      <span>© <span id="year">2026</span> EcoHub</span>
+      <span>Learn together. Act for the planet.</span>
+    </div>
+  </footer>
+  <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+</body>
+</html>

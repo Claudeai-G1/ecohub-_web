@@ -1,2 +1,3 @@
-# ecohub-_web
-ecohub_web is an open-source platform helping environmental institutions teach, mobilize, quiz, publish announcements, and run online clubs. It combines courses, quizzes, publications, events, impact tracking, and club management—supporting climate education and COP-aligned community action.
+# EcoHub
+
+EcoHub is an open-source environmental learning and community action platform for institutions. It brings courses, quizzes, announcements, publications, events, and online clubs together to help communities learn and act for the planet.
